@@ -13,6 +13,8 @@ The adapter uses an [Espressif ESP32-C3](https://www.espressif.com/en/products/s
 > [!WARNING]
 > You must not connect the USB-C port of the emonWiFi while the emonWiFi is plugged into an emonTx. Doing so can cause damage to your emonTx.
 
+It can be purchased from the [OpenEnergyMonitor shop](https://shop.openenergymonitor.com/emonwifi/).
+
 ## Hardware Setup
 
 ### Installing the pin headers
